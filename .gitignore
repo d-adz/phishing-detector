@@ -1,0 +1,4 @@
+__pycache__/
+*.eml
+!sample_phish.eml
+!sample_safe.eml
