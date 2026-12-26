@@ -1,0 +1,8 @@
+From: "PayPal Security" <alerts@secure-mail.example>
+Reply-To: help@other.example
+Subject: Urgent: your account is suspended
+Authentication-Results: mx.example; spf=fail; dkim=none; dmarc=fail
+Content-Type: text/html; charset=utf-8
+
+<p>Dear customer, please verify your account.</p>
+<a href="http://192.0.2.10/login">www.paypal.com</a>
